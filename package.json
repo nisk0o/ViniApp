@@ -1,0 +1,9 @@
+{
+  "name": "vinicus-y-amigos",
+  "version": "1.0.0",
+  "description": "App de la Zerg Vinicus y Amigos, con backend Node.js sin dependencias externas.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
